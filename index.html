@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Badulla Central College — Official Exam Results Portal</title>
+  <meta name="description" content="Official examination results portal for Badulla Central College, Badulla, Sri Lanka. View notices, exam schedules, FAQs, and look up verified student results." />
+  <meta name="theme-color" content="#3730A3" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:title" content="Badulla Central College — Exam Results Portal" />
+  <meta property="og:description" content="Fast, accessible, and privacy-first exam results portal for Badulla Central College students and parents." />
+  <meta property="og:type" content="website" />
+
+  <!-- Inline SVG College Crest Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233730A3'/%3E%3Cpath d='M32 10L50 18v15c0 11.5-7.7 20.4-18 23-10.3-2.6-18-11.5-18-23V18l18-8z' fill='%23FFFFFF' fill-opacity='0.16' stroke='%23FBBF24' stroke-width='2.5'/%3E%3Cpath d='M32 19l-11 5.5L32 30l11-5.5L32 19z' fill='%23FFFFFF'/%3E%3Cpath d='M24 29v7.5c0 3 3.6 5.5 8 5.5s8-2.5 8-5.5V29l-8 4-8-4z' fill='%232DD4BF'/%3E%3C/svg%3E" />
+
+  <!-- Preconnect Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash before first paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('bcc_portal_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Inline Critical CSS -->
+  <style>
+    :root { --bg-page: #f8fafc; --text-primary: #0f172a; --color-primary: #3730a3; }
+    html.dark { --bg-page: #0b1120; --text-primary: #f8fafc; --color-primary: #6366f1; }
+    body { margin: 0; background: var(--bg-page); color: var(--text-primary); font-family: 'Inter', system-ui, sans-serif; }
+    [hidden] { display: none !important; }
+  </style>
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#3730A3', hover: '#312E81', light: '#EEF2FF' },
+            accent: { DEFAULT: '#0D9488', light: '#F0FDFA' }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            heading: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="min-h-screen flex flex-col antialiased selection:bg-indigo-600 selection:text-white">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       1. STICKY HEADER (Home Active)
+       ====================================================================== -->
+  <header class="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-glass)] backdrop-blur-md">
+    <div class="portal-container flex h-16 sm:h-20 items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 text-left no-underline group min-w-0">
+        <span class="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3730A3] via-[#4338CA] to-[#0D9488] text-white shadow-md ring-2 ring-amber-400/45 transition-transform group-hover:scale-105" aria-hidden="true">
+          <svg class="h-7 w-7" viewBox="0 0 32 32" fill="none">
+            <path d="M16 3L27 7.5v8.8c0 6.8-4.7 12.1-11 13.7C9.7 28.4 5 23.1 5 16.3V7.5L16 3z" fill="white" fill-opacity="0.14" stroke="#FCD34D" stroke-width="1.5"/>
+            <path d="M16 9.5L8.5 13.2 16 17l7.5-3.8L16 9.5z" fill="#FFFFFF"/>
+            <path d="M11 16v4.6c0 1.9 2.2 3.4 5 3.4s5-1.5 5-3.4V16l-5 2.5-5-2.5z" fill="#5EEAD4"/>
+          </svg>
+        </span>
+        <span class="min-w-0">
+          <span class="block truncate font-heading text-base sm:text-lg font-extrabold text-[var(--text-primary)] leading-tight">
+            Badulla Central College
+          </span>
+          <span class="block truncate text-xs font-medium text-[var(--text-muted)]">
+            Official Exam Results Portal · Uva Province
+          </span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-1">
+        <a href="index.html" aria-current="page" class="px-3.5 py-2.5 rounded-xl text-sm font-bold text-[var(--color-primary)] bg-[var(--color-primary-soft)]">Home</a>
+        <a href="check-results.html" class="px-3.5 py-2.5 rounded-xl text-sm font-semibold text-[var(--text-secondary)] hover:text-[var(--color-primary)] hover:bg-[var(--bg-surface-muted)] transition-colors">Check Results</a>
+        <a href="#calendar-section" class="px-3.5 py-2.5 rounded-xl text-sm font-semibold text-[var(--text-secondary)] hover:text-[var(--color-primary)] hover:bg-[var(--bg-surface-muted)] transition-colors">Exam Calendar</a>
+        <a href="#faq-section" class="px-3.5 py-2.5 rounded-xl text-sm font-semibold text-[var(--text-secondary)] hover:text-[var(--color-primary)] hover:bg-[var(--bg-surface-muted)] transition-colors">Help / FAQ</a>
+        <a href="#contact-footer" class="px-3.5 py-2.5 rounded-xl text-sm font-semibold text-[var(--text-secondary)] hover:text-[var(--color-primary)] hover:bg-[var(--bg-surface-muted)] transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="check-results.html" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[var(--color-primary)] text-white text-sm font-semibold hover:bg-[var(--color-primary-hover)] transition-colors shadow-sm no-underline">
+          <span>Check Results</span>
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--color-primary)] transition-colors shadow-sm"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <svg id="icon-sun" class="h-5 w-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg id="icon-moon" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+
+        <button
+          id="mobile-menu-open"
+          type="button"
+          class="lg:hidden inline-flex h-12 w-12 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--color-primary)] transition-colors shadow-sm"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-sm hidden lg:hidden" aria-hidden="true"></div>
+  <aside
+    id="mobile-drawer"
+    class="fixed top-0 right-0 z-50 h-full w-80 max-w-[85vw] bg-[var(--bg-surface)] border-l border-[var(--border-subtle)] shadow-2xl p-6 flex flex-col justify-between translate-x-full transition-transform duration-200 lg:hidden"
+    aria-label="Mobile navigation"
+    aria-hidden="true"
+  >
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-[var(--border-subtle)]">
+        <span class="font-heading font-bold text-base text-[var(--text-primary)]">Badulla Central College</span>
+        <button
+          id="mobile-menu-close"
+          type="button"
+          class="inline-flex h-12 w-12 items-center justify-center rounded-xl border border-[var(--border-strong)] text-[var(--text-primary)]"
+          aria-label="Close navigation menu"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Mobile links" class="mt-4 flex flex-col gap-2">
+        <a href="index.html" aria-current="page" class="mobile-nav-link flex items-center min-h-[48px] px-4 rounded-xl font-bold text-[var(--color-primary)] bg-[var(--color-primary-soft)]">Home</a>
+        <a href="check-results.html" class="mobile-nav-link flex items-center min-h-[48px] px-4 rounded-xl font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]">Check Results</a>
+        <a href="#announcements-section" class="mobile-nav-link flex items-center min-h-[48px] px-4 rounded-xl font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]">Announcements</a>
+        <a href="#calendar-section" class="mobile-nav-link flex items-center min-h-[48px] px-4 rounded-xl font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]">Exam Calendar</a>
+        <a href="#faq-section" class="mobile-nav-link flex items-center min-h-[48px] px-4 rounded-xl font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]">Help / FAQ</a>
+        <a href="#contact-footer" class="mobile-nav-link flex items-center min-h-[48px] px-4 rounded-xl font-medium text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)]">Contact Office</a>
+      </nav>
+    </div>
+    <div class="pt-4 border-t border-[var(--border-subtle)] text-xs text-[var(--text-muted)]">
+      <p class="font-semibold text-[var(--text-secondary)]">Examinations Helpline</p>
+      <p class="mt-1">+94 55 222 4810 · Mon–Fri, 8:00 AM–3:30 PM</p>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       MAIN CONTENT (HOME PAGE)
+       ====================================================================== -->
+  <main id="main-content" class="flex-1">
+    <!-- HOME HERO SECTION -->
+    <section class="hero-backdrop pt-10 pb-14 sm:pt-16 sm:pb-24 border-b border-[var(--border-subtle)]">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="portal-container relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left: Headline + Primary Navigation CTA to Check Results Page -->
+          <div class="lg:col-span-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-strong)] shadow-sm text-xs font-bold text-[var(--text-primary)] mb-5">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>Term 2 (2026) Official Results Published</span>
+            </div>
+
+            <h1 class="font-heading font-extrabold text-[length:var(--text-hero)] leading-[1.06] text-[var(--text-primary)]">
+              Your results, <span class="text-gradient-brand">one tap away</span>
+            </h1>
+
+            <p class="mt-4 text-base sm:text-lg text-[var(--text-secondary)] max-w-xl leading-relaxed">
+              Welcome to the official examination portal of <strong>Badulla Central College</strong>. Access verified subject marks, class rank, visual growth analytics, and official PDF transcripts anytime on any device.
+            </p>
+
+            <!-- Primary & Secondary Hero CTAs -->
+            <div class="mt-7 flex flex-wrap items-center gap-3.5">
+              <a href="check-results.html" class="btn-primary no-underline px-7">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <span>Check Exam Results</span>
+              </a>
+              <a href="#calendar-section" class="btn-secondary no-underline !min-h-[52px] px-5">
+                <svg class="h-4 w-4 text-[var(--color-primary)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="4" rx="2" />
+                  <path d="M16 2v4M8 2v4M3 10h18" />
+                </svg>
+                <span>2026–2027 Exam Calendar</span>
+              </a>
+            </div>
+
+            <!-- 3-Step Visual Guide -->
+            <div class="mt-8 flex flex-wrap items-center gap-2 text-xs font-semibold text-[var(--text-secondary)]">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-sm">
+                <span class="flex h-5 w-5 items-center justify-center rounded-full bg-[var(--color-primary)] text-white text-[11px] font-bold">1</span>
+                Open Check Results
+              </span>
+              <span class="text-[var(--text-muted)]" aria-hidden="true">→</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-sm">
+                <span class="flex h-5 w-5 items-center justify-center rounded-full bg-[var(--color-accent)] text-white text-[11px] font-bold">2</span>
+                Enter Index Number
+              </span>
+              <span class="text-[var(--text-muted)]" aria-hidden="true">→</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] shadow-sm">
+                <span class="flex h-5 w-5 items-center justify-center rounded-full bg-amber-500 text-white text-[11px] font-bold">3</span>
+                Download A4 PDF
+              </span>
+            </div>
+          </div>
+
+          <!-- Right: Decorative Portal Showcase Card (Links to Check Results) -->
+          <div class="lg:col-span-6">
+            <div class="glass-card">
+              <div class="h-1.5 w-full bg-gradient-to-r from-[#3730A3] via-[#0D9488] to-[#D97706]" aria-hidden="true"></div>
+              <div class="p-6 sm:p-8 space-y-6">
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3730A3] to-[#0D9488] text-white shadow-md" aria-hidden="true">
+                      <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                        <path d="m9 12 2 2 4-4" />
+                      </svg>
+                    </span>
+                    <div>
+                      <h2 class="font-heading text-lg font-bold text-[var(--text-primary)]">Why Families Trust This Portal</h2>
+                      <p class="text-xs text-[var(--text-muted)]">Built for mobile phones, parents &amp; teachers</p>
+                    </div>
+                  </div>
+                  <span class="status-badge status-pass">
+                    <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    <span>Fast &amp; Private</span>
+                  </span>
+                </div>
+
+                <!-- 4 Feature Preview Tiles -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+                    <p class="font-heading text-sm font-bold text-[var(--color-primary)]">Under 15 Seconds</p>
+                    <p class="text-xs text-[var(--text-secondary)] mt-1">Lightweight page loads cleanly even on slow mobile connections.</p>
+                  </div>
+                  <div class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+                    <p class="font-heading text-sm font-bold text-[var(--color-accent)]">Term-to-Term Trends</p>
+                    <p class="text-xs text-[var(--text-secondary)] mt-1">See subject progress charts, domain rings, and rank changes.</p>
+                  </div>
+                  <div class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+                    <p class="font-heading text-sm font-bold text-[var(--color-gold)]">Print &amp; PDF Ready</p>
+                    <p class="text-xs text-[var(--text-secondary)] mt-1">One-click A4 provisional transcript with official school header.</p>
+                  </div>
+                  <div class="rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-surface)] p-4">
+                    <p class="font-heading text-sm font-bold text-[var(--text-primary)]">Zero Public Lists</p>
+                    <p class="text-xs text-[var(--text-secondary)] mt-1">Only the requested index number's verified record is displayed.</p>
+                  </div>
+                </div>
+
+                <!-- Direct Launch Bar -->
+                <div class="rounded-2xl bg-[var(--bg-surface-muted)] border border-[var(--border-subtle)] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <p class="font-heading text-sm font-bold text-[var(--text-primary)]">Ready with your Index Number?</p>
+                    <p class="text-xs text-[var(--text-muted)]">Format: <code class="font-mono">BCC-2026-NNNN</code> (e.g., BCC-2026-1042)</p>
+                  </div>
+                  <a href="check-results.html" class="btn-primary no-underline !min-h-[48px] !py-2.5 !px-5 text-sm shrink-0">
+                    <span>Go to Result Lookup</span>
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANNOUNCEMENTS STRIP -->
+    <section id="announcements-section" aria-labelledby="announcements-heading" class="py-12 sm:py-16 border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+      <div class="portal-container reveal-on-scroll">
+        <div class="flex flex-wrap items-end justify-between gap-2 mb-7">
+          <div>
+            <span class="section-eyebrow">Exam Board Updates</span>
+            <h2 id="announcements-heading" class="font-heading text-[length:var(--text-2xl)] font-bold text-[var(--text-primary)]">
+              Official Notices &amp; Deadlines
+            </h2>
+            <p class="text-sm sm:text-base text-[var(--text-muted)] mt-1">Important announcements from the Badulla Central College Examinations Office</p>
+          </div>
+        </div>
+        <div id="announcements-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- EXAM CALENDAR / TIMELINE SECTION -->
+    <section id="calendar-section" aria-labelledby="calendar-heading" class="py-12 sm:py-16 border-b border-[var(--border-subtle)]">
+      <div class="portal-container reveal-on-scroll">
+        <div class="max-w-2xl mb-8">
+          <span class="section-eyebrow">Academic Schedule</span>
+          <h2 id="calendar-heading" class="font-heading text-[length:var(--text-2xl)] font-bold text-[var(--text-primary)]">
+            2026–2027 Exam &amp; Result Calendar
+          </h2>
+          <p class="mt-2 text-base text-[var(--text-secondary)]">
+            Track result publication dates, re-scrutiny deadlines, and upcoming examination windows.
+          </p>
+        </div>
+        <ol id="calendar-timeline" class="relative border-l-2 border-[var(--color-primary-border)] ml-3 space-y-6 pl-6 sm:pl-8"></ol>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq-section" aria-labelledby="faq-heading" class="py-12 sm:py-16 bg-[var(--bg-surface)]">
+      <div class="portal-container reveal-on-scroll max-w-4xl">
+        <div class="text-center mb-8 sm:mb-10">
+          <span class="section-eyebrow">Student &amp; Parent Help</span>
+          <h2 id="faq-heading" class="font-heading text-[length:var(--text-2xl)] font-bold text-[var(--text-primary)]">
+            Frequently Asked Questions
+          </h2>
+          <p class="mt-2 text-base text-[var(--text-secondary)]">
+            Quick answers for Badulla Central College students, parents, and guardians
+          </p>
+        </div>
+
+        <div id="faq-list" class="space-y-3.5">
+          <div class="surface-card faq-item overflow-hidden" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-heading font-semibold text-base text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] min-h-[60px]" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span class="flex items-center gap-3">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--color-primary-soft)] text-[var(--color-primary)] text-xs font-extrabold tabular-nums">01</span>
+                  <span>Where do I find my Student ID / Index Number?</span>
+                </span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-[var(--text-muted)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" class="px-5 pb-5 text-sm sm:text-base text-[var(--text-secondary)] border-t border-[var(--border-subtle)] pt-4 hidden">
+              Your 13-character Index Number (e.g., <code class="px-1.5 py-0.5 rounded bg-[var(--bg-surface-muted)] font-mono">BCC-2026-1042</code>) is printed at the top right of your Examination Admission Card and on previous term report booklets. If misplaced, please contact your Class Advisor or the Badulla Central College Examinations Office.
+            </div>
+          </div>
+
+          <div class="surface-card faq-item overflow-hidden" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-heading font-semibold text-base text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] min-h-[60px]" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span class="flex items-center gap-3">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--color-primary-soft)] text-[var(--color-primary)] text-xs font-extrabold tabular-nums">02</span>
+                  <span>How do I apply for paper re-correction or re-scrutiny?</span>
+                </span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-[var(--text-muted)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" class="px-5 pb-5 text-sm sm:text-base text-[var(--text-secondary)] border-t border-[var(--border-subtle)] pt-4 hidden">
+              Parents or guardians may submit a Re-Scrutiny Request Form at the Main Examinations Office within 10 working days of result publication (by <strong>04 December 2026</strong> for Term 2). Subject heads review mark addition and ungraded sections within 5 school days.
+            </div>
+          </div>
+
+          <div class="surface-card faq-item overflow-hidden" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-heading font-semibold text-base text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] min-h-[60px]" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span class="flex items-center gap-3">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--color-primary-soft)] text-[var(--color-primary)] text-xs font-extrabold tabular-nums">03</span>
+                  <span>Why does it say "Results not published yet" for some exams?</span>
+                </span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-[var(--text-muted)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" class="px-5 pb-5 text-sm sm:text-base text-[var(--text-secondary)] border-t border-[var(--border-subtle)] pt-4 hidden">
+              Results appear online only after script marking, moderation, and Principal sign-off are complete. Check the 2026–2027 Exam Calendar above for the scheduled publication date of upcoming Term 3, Mock, and Final exams.
+            </div>
+          </div>
+
+          <div class="surface-card faq-item overflow-hidden" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-heading font-semibold text-base text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] min-h-[60px]" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span class="flex items-center gap-3">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--color-primary-soft)] text-[var(--color-primary)] text-xs font-extrabold tabular-nums">04</span>
+                  <span>What support is available if a student receives a "Needs Support" grade?</span>
+                </span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-[var(--text-muted)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" class="px-5 pb-5 text-sm sm:text-base text-[var(--text-secondary)] border-t border-[var(--border-subtle)] pt-4 hidden">
+              Every student learns at a different pace. Students scoring below 40% in any subject are automatically invited to free afternoon Study Clinics in Block B and paired with a subject mentor during Parent–Teacher Progress Consultations.
+            </div>
+          </div>
+
+          <div class="surface-card faq-item overflow-hidden" data-open="false">
+            <h3>
+              <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-heading font-semibold text-base text-[var(--text-primary)] hover:bg-[var(--bg-surface-muted)] min-h-[60px]" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span class="flex items-center gap-3">
+                  <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--color-primary-soft)] text-[var(--color-primary)] text-xs font-extrabold tabular-nums">05</span>
+                  <span>Is the printed transcript accepted for official transfers or scholarships?</span>
+                </span>
+                <svg class="faq-icon h-5 w-5 shrink-0 text-[var(--text-muted)] transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" class="px-5 pb-5 text-sm sm:text-base text-[var(--text-secondary)] border-t border-[var(--border-subtle)] pt-4 hidden">
+              Portal printouts and PDFs serve as official provisional statements for parents and internal planning. For embossed transcripts required by universities or provincial education boards, please request a stamped copy from the Registrar.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact-footer" class="portal-footer pt-14 pb-8">
+    <div class="portal-container relative z-10">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3">
+            <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#4F46E5] to-[#0D9488] text-white shadow-md ring-1 ring-amber-300/40" aria-hidden="true">
+              <svg class="h-6 w-6" viewBox="0 0 32 32" fill="none">
+                <path d="M16 3L27 7.5v8.8c0 6.8-4.7 12.1-11 13.7C9.7 28.4 5 23.1 5 16.3V7.5L16 3z" fill="white" fill-opacity="0.14" stroke="#FCD34D" stroke-width="1.5"/>
+                <path d="M16 9.5L8.5 13.2 16 17l7.5-3.8L16 9.5z" fill="#FFFFFF"/>
+                <path d="M11 16v4.6c0 1.9 2.2 3.4 5 3.4s5-1.5 5-3.4V16l-5 2.5-5-2.5z" fill="#5EEAD4"/>
+              </svg>
+            </span>
+            <div>
+              <p class="font-heading font-bold text-lg text-white">Badulla Central College</p>
+              <p class="text-xs text-slate-400">Badulla, Uva Province, Sri Lanka</p>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-slate-300 max-w-md leading-relaxed">
+            <strong class="text-white">Data Protection &amp; Privacy:</strong> Student academic records are confidential and protected under school data governance guidelines. Automated bulk scraping or unauthorized access is prohibited.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5 text-sm text-slate-300">
+          <h2 class="font-heading font-bold text-xs uppercase tracking-widest text-indigo-300 mb-3">Examinations Office</h2>
+          <p>Kandegedara Road, Badulla 90000, Sri Lanka</p>
+          <p>Tel: <a href="tel:+94552224810" class="text-teal-300 hover:underline font-semibold">+94 55 222 4810</a></p>
+          <p>Email: <a href="mailto:examinations@badullacentral.lk" class="text-teal-300 hover:underline font-semibold">examinations@badullacentral.lk</a></p>
+          <p class="text-xs text-slate-400">Hours: Mon – Fri, 8:00 AM – 3:30 PM (IST)</p>
+        </div>
+
+        <div class="md:col-span-3">
+          <h2 class="font-heading font-bold text-xs uppercase tracking-widest text-indigo-300 mb-3">Quick Links</h2>
+          <ul class="space-y-2 text-sm text-slate-300">
+            <li><a href="check-results.html" class="hover:text-white transition-colors">Check Results</a></li>
+            <li><a href="#calendar-section" class="hover:text-white transition-colors">Exam Calendar</a></li>
+            <li><a href="#faq-section" class="hover:text-white transition-colors">Help &amp; FAQ</a></li>
+          </ul>
+          <div class="mt-5 flex items-center gap-2.5">
+            <a href="#contact-footer" aria-label="Badulla Central College Website" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-800/70 text-slate-300 hover:text-white hover:border-indigo-400 transition-colors">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </a>
+            <a href="mailto:examinations@badullacentral.lk" aria-label="Email Examinations Office" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700 bg-slate-800/70 text-slate-300 hover:text-white hover:border-teal-400 transition-colors">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+        <p>&copy; 2026 Badulla Central College. All rights reserved.</p>
+        <p>Built for WCAG 2.2 AA Accessibility · Lightweight Static Portal</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-region" aria-live="polite" aria-atomic="true" class="fixed bottom-4 right-4 z-50 max-w-sm pointer-events-none"></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

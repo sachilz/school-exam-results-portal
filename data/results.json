@@ -1,0 +1,454 @@
+{
+  "_securityNotice": "MOCK DATA ONLY. In production, never expose all student records in a static JSON bundle. Replace with an authenticated HTTPS POST endpoint (/api/results/lookup) that validates index number, DOB/PIN, CAPTCHA token, and rate limits server-side, returning only the single verified student's transcript.",
+  "school": {
+    "name": "Badulla Central College",
+    "location": "Badulla, Sri Lanka",
+    "address": "Kandegedara Road, Badulla 90000, Uva Province, Sri Lanka",
+    "phone": "+94 55 222 4810",
+    "email": "examinations@badullacentral.lk",
+    "officeHours": "Monday – Friday, 8:00 AM – 3:30 PM (IST)",
+    "portalVersion": "2026.2"
+  },
+  "gradingScale": [
+    { "grade": "A", "range": "75 – 100", "gpa": "4.0", "label": "Distinction", "tone": "pass", "description": "Outstanding mastery of subject concepts and application." },
+    { "grade": "B", "range": "65 – 74", "gpa": "3.3", "label": "Credit", "tone": "pass", "description": "Strong understanding with consistent analytical accuracy." },
+    { "grade": "C", "range": "50 – 64", "gpa": "2.5", "label": "Merit Pass", "tone": "info", "description": "Satisfactory grasp of core curriculum standards." },
+    { "grade": "S", "range": "40 – 49", "gpa": "1.7", "label": "Conditional Pass", "tone": "warn", "description": "Basic foundation met; targeted revision recommended." },
+    { "grade": "W", "range": "0 – 39", "gpa": "0.0", "label": "Needs Support", "tone": "fail", "description": "Additional guided practice and teacher support scheduled." }
+  ],
+  "examPublications": {
+    "2026": {
+      "term-1": { "label": "Term 1 Examination", "published": true, "releaseDate": "2026-04-10" },
+      "mid-term": { "label": "Mid-Term Assessment", "published": true, "releaseDate": "2026-07-18" },
+      "term-2": { "label": "Term 2 Examination", "published": true, "releaseDate": "2026-11-24" },
+      "term-3": { "label": "Term 3 Examination", "published": false, "expectedReleaseDate": "2027-01-18", "note": "Term 3 scripts are currently undergoing moderation by subject heads." },
+      "final": { "label": "Annual Final Examination", "published": false, "expectedReleaseDate": "2027-02-05", "note": "Annual Final examinations take place in January 2027." },
+      "mock": { "label": "Mock Board Examination", "published": false, "expectedReleaseDate": "2026-12-19", "note": "Mock scripts are being graded; provisional marks publish 19 December 2026." }
+    },
+    "2025": {
+      "term-1": { "label": "Term 1 Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2025 Term 1 records are archived. Contact the Examinations Office for certified transcripts." },
+      "mid-term": { "label": "Mid-Term Assessment", "published": false, "expectedReleaseDate": "Archived", "note": "2025 Mid-Term records are archived." },
+      "term-2": { "label": "Term 2 Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2025 Term 2 records are archived." },
+      "term-3": { "label": "Term 3 Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2025 Term 3 records are archived." },
+      "final": { "label": "Annual Final Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2025 Annual Final records are available via the Registrar's Office." },
+      "mock": { "label": "Mock Board Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2025 Mock records are archived." }
+    },
+    "2024": {
+      "term-1": { "label": "Term 1 Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2024 records have moved to long-term school archive." },
+      "mid-term": { "label": "Mid-Term Assessment", "published": false, "expectedReleaseDate": "Archived", "note": "2024 records have moved to long-term school archive." },
+      "term-2": { "label": "Term 2 Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2024 records have moved to long-term school archive." },
+      "term-3": { "label": "Term 3 Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2024 records have moved to long-term school archive." },
+      "final": { "label": "Annual Final Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2024 records have moved to long-term school archive." },
+      "mock": { "label": "Mock Board Examination", "published": false, "expectedReleaseDate": "Archived", "note": "2024 records have moved to long-term school archive." }
+    }
+  },
+  "announcements": [
+    {
+      "id": "ann-1",
+      "badge": "Live Now",
+      "tone": "pass",
+      "title": "Term 2 Examination Results Published",
+      "detail": "Grades 6–13 Term 2 verified transcripts for Badulla Central College are live as of 24 Nov 2026.",
+      "date": "24 Nov 2026"
+    },
+    {
+      "id": "ann-2",
+      "badge": "Deadline: 04 Dec",
+      "tone": "warn",
+      "title": "Re-scrutiny & Script Review Window",
+      "detail": "Submit paper re-correction requests at the Main Examinations Office before 3:00 PM on 04 Dec 2026.",
+      "date": "Closes 04 Dec 2026"
+    },
+    {
+      "id": "ann-3",
+      "badge": "Support",
+      "tone": "info",
+      "title": "Academic Mentoring & Study Clinics",
+      "detail": "Subject-wise booster clinics for students needing extra support begin 07 Dec 2026 in Block B.",
+      "date": "Starts 07 Dec 2026"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "24 Nov 2026",
+      "title": "Term 2 Official Results Release",
+      "description": "Digital provisional mark sheets available online for all grades.",
+      "status": "Completed",
+      "tone": "pass"
+    },
+    {
+      "date": "04 Dec 2026",
+      "title": "Re-scrutiny Application Deadline",
+      "description": "Last day for parents/guardians to request script re-verification.",
+      "status": "Upcoming",
+      "tone": "warn"
+    },
+    {
+      "date": "08 Dec 2026",
+      "title": "Parent–Teacher Progress Consultations",
+      "description": "Scheduled 15-minute review slots with class advisors and subject leads.",
+      "status": "Scheduled",
+      "tone": "info"
+    },
+    {
+      "date": "11 Dec – 16 Dec 2026",
+      "title": "Mock Board Examinations (Grades 11 & 13)",
+      "description": "Full-syllabus timed papers held in the Main Examination Hall.",
+      "status": "Scheduled",
+      "tone": "info"
+    },
+    {
+      "date": "18 Jan 2027",
+      "title": "Term 3 Results Publication",
+      "description": "Provisional Term 3 results go live at 9:00 AM IST.",
+      "status": "Planned",
+      "tone": "info"
+    }
+  ],
+  "students": [
+    {
+      "indexNumber": "BCC-2026-1042",
+      "name": "Amaya Perera",
+      "class": "Grade 10-A",
+      "dob": "2011-05-14",
+      "pin": "4821",
+      "attendance": "97%",
+      "exams": {
+        "2026|term-1": {
+          "examLabel": "Term 1 Examination",
+          "year": "2026",
+          "publishedDate": "10 Apr 2026",
+          "classRank": "7 of 42",
+          "status": "Pass — Credit",
+          "statusTone": "pass",
+          "previousExamKey": null,
+          "teacherRemark": "Amaya started the year with admirable focus in Sciences and Computing. Deeper practice on structured essay arguments in History will lift her into the top five.",
+          "principalRemark": "Steady, reliable effort. Keep building your analytical writing.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 81, "maxMarks": 100, "grade": "A", "remark": "Strong algebraic fluency" },
+            { "name": "Physics", "domain": "STEM", "marks": 74, "maxMarks": 100, "grade": "B", "remark": "Good lab work; check units" },
+            { "name": "Chemistry", "domain": "STEM", "marks": 76, "maxMarks": 100, "grade": "A", "remark": "Clear stoichiometry steps" },
+            { "name": "English Language", "domain": "Languages", "marks": 78, "maxMarks": 100, "grade": "A", "remark": "Expressive comprehension" },
+            { "name": "Sinhala Literature", "domain": "Languages", "marks": 72, "maxMarks": 100, "grade": "B", "remark": "Thoughtful commentary" },
+            { "name": "History & Civics", "domain": "Humanities", "marks": 66, "maxMarks": 100, "grade": "B", "remark": "Expand source analysis" },
+            { "name": "Information Tech", "domain": "Applied", "marks": 88, "maxMarks": 100, "grade": "A", "remark": "Excellent logic design" },
+            { "name": "Geography", "domain": "Humanities", "marks": 71, "maxMarks": 100, "grade": "B", "remark": "Accurate map reading" }
+          ]
+        },
+        "2026|mid-term": {
+          "examLabel": "Mid-Term Assessment",
+          "year": "2026",
+          "publishedDate": "18 Jul 2026",
+          "classRank": "5 of 42",
+          "status": "Pass — Distinction",
+          "statusTone": "pass",
+          "previousExamKey": "2026|term-1",
+          "teacherRemark": "Notable upward climb in Physics and History. Amaya's revision schedules and peer study sessions are paying off visibly.",
+          "principalRemark": "Commendable mid-year progress and disciplined study habits.",
+          "subjects": [
+            { "name": "Mathematics", "marks": 85, "domain": "STEM", "maxMarks": 100, "grade": "A", "remark": "Confident problem solving" },
+            { "name": "Physics", "marks": 80, "domain": "STEM", "maxMarks": 100, "grade": "A", "remark": "Improved mechanics accuracy" },
+            { "name": "Chemistry", "marks": 79, "domain": "STEM", "maxMarks": 100, "grade": "A", "remark": "Consistent practical scores" },
+            { "name": "English Language", "marks": 82, "domain": "Languages", "maxMarks": 100, "grade": "A", "remark": "Well-structured essays" },
+            { "name": "Sinhala Literature", "marks": 75, "domain": "Languages", "maxMarks": 100, "grade": "A", "remark": "Strong textual quotes" },
+            { "name": "History & Civics", "marks": 72, "domain": "Humanities", "maxMarks": 100, "grade": "B", "remark": "Clearer chronological links" },
+            { "name": "Information Tech", "marks": 91, "domain": "Applied", "maxMarks": 100, "grade": "A", "remark": "Top tier coding task" },
+            { "name": "Geography", "marks": 74, "domain": "Humanities", "maxMarks": 100, "grade": "B", "remark": "Solid fieldwork summary" }
+          ]
+        },
+        "2026|term-2": {
+          "examLabel": "Term 2 Examination",
+          "year": "2026",
+          "publishedDate": "24 Nov 2026",
+          "classRank": "3 of 42",
+          "status": "Pass — Distinction",
+          "statusTone": "pass",
+          "previousExamKey": "2026|mid-term",
+          "teacherRemark": "Outstanding term! Amaya rose to 3rd in class with distinctions across all eight subjects. Her collaborative attitude in the robotics club also deserves recognition.",
+          "principalRemark": "Honour Roll distinction at Badulla Central College. A wonderful example of consistent growth across every term.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 91, "maxMarks": 100, "grade": "A", "remark": "Exceptional trigonometry mastery" },
+            { "name": "Physics", "domain": "STEM", "marks": 86, "maxMarks": 100, "grade": "A", "remark": "Clear circuit diagrams" },
+            { "name": "Chemistry", "domain": "STEM", "marks": 83, "maxMarks": 100, "grade": "A", "remark": "Balanced equation precision" },
+            { "name": "English Language", "domain": "Languages", "marks": 87, "maxMarks": 100, "grade": "A", "remark": "Persuasive vocabulary" },
+            { "name": "Sinhala Literature", "domain": "Languages", "marks": 78, "maxMarks": 100, "grade": "A", "remark": "Insightful critique" },
+            { "name": "History & Civics", "domain": "Humanities", "marks": 77, "maxMarks": 100, "grade": "A", "remark": "Strong evidence synthesis" },
+            { "name": "Information Tech", "domain": "Applied", "marks": 94, "maxMarks": 100, "grade": "A", "remark": "Highest score in cohort" },
+            { "name": "Geography", "domain": "Humanities", "marks": 79, "maxMarks": 100, "grade": "A", "remark": "Thorough climate analysis" }
+          ]
+        }
+      }
+    },
+    {
+      "indexNumber": "BCC-2026-1088",
+      "name": "Liam Fernando",
+      "class": "Grade 11-B",
+      "dob": "2010-09-22",
+      "pin": "3190",
+      "attendance": "94%",
+      "exams": {
+        "2026|term-1": {
+          "examLabel": "Term 1 Examination",
+          "year": "2026",
+          "publishedDate": "10 Apr 2026",
+          "classRank": "14 of 40",
+          "status": "Pass — Credit",
+          "statusTone": "pass",
+          "previousExamKey": null,
+          "teacherRemark": "Liam brings great curiosity to Commerce and Mathematics. Completing past-paper timed drills will reduce careless arithmetic slips.",
+          "principalRemark": "Dependable start to Grade 11; keep aiming higher.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 69, "maxMarks": 100, "grade": "B", "remark": "Good method; minor slips" },
+            { "name": "Combined Science", "domain": "STEM", "marks": 64, "maxMarks": 100, "grade": "C", "remark": "Revise organic basics" },
+            { "name": "English Language", "domain": "Languages", "marks": 72, "maxMarks": 100, "grade": "B", "remark": "Clear summary writing" },
+            { "name": "Commerce & Accounts", "domain": "Applied", "marks": 77, "maxMarks": 100, "grade": "A", "remark": "Strong ledger accuracy" },
+            { "name": "Economics", "domain": "Humanities", "marks": 70, "maxMarks": 100, "grade": "B", "remark": "Good real-world examples" },
+            { "name": "Information Tech", "domain": "Applied", "marks": 73, "maxMarks": 100, "grade": "B", "remark": "Steady spreadsheet work" },
+            { "name": "Citizenship Ed.", "domain": "Humanities", "marks": 68, "maxMarks": 100, "grade": "B", "remark": "Active class debates" }
+          ]
+        },
+        "2026|mid-term": {
+          "examLabel": "Mid-Term Assessment",
+          "year": "2026",
+          "publishedDate": "18 Jul 2026",
+          "classRank": "12 of 40",
+          "status": "Pass — Credit",
+          "statusTone": "pass",
+          "previousExamKey": "2026|term-1",
+          "teacherRemark": "Liam maintained solid grades across all subjects and lifted Combined Science into a Credit band.",
+          "principalRemark": "Balanced performance and positive teamwork.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 71, "maxMarks": 100, "grade": "B", "remark": "Steadier time management" },
+            { "name": "Combined Science", "domain": "STEM", "marks": 68, "maxMarks": 100, "grade": "B", "remark": "Better biology diagrams" },
+            { "name": "English Language", "domain": "Languages", "marks": 70, "maxMarks": 100, "grade": "B", "remark": "Good reading comprehension" },
+            { "name": "Commerce & Accounts", "domain": "Applied", "marks": 80, "maxMarks": 100, "grade": "A", "remark": "Accurate trial balances" },
+            { "name": "Economics", "domain": "Humanities", "marks": 73, "maxMarks": 100, "grade": "B", "remark": "Sharp demand-curve graphs" },
+            { "name": "Information Tech", "domain": "Applied", "marks": 76, "maxMarks": 100, "grade": "A", "remark": "Clean database queries" },
+            { "name": "Citizenship Ed.", "domain": "Humanities", "marks": 71, "maxMarks": 100, "grade": "B", "remark": "Consistent participation" }
+          ]
+        },
+        "2026|term-2": {
+          "examLabel": "Term 2 Examination",
+          "year": "2026",
+          "publishedDate": "24 Nov 2026",
+          "classRank": "11 of 40",
+          "status": "Pass — Credit",
+          "statusTone": "pass",
+          "previousExamKey": "2026|mid-term",
+          "teacherRemark": "Consistent, reliable effort from Liam. Commerce and IT continue to be standout strengths as he prepares for Mock Boards.",
+          "principalRemark": "Well-rounded Term 2 result. Keep sharpening Science revision ahead of Mocks.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 73, "maxMarks": 100, "grade": "B", "remark": "Good geometry proofs" },
+            { "name": "Combined Science", "domain": "STEM", "marks": 67, "maxMarks": 100, "grade": "B", "remark": "Maintain revision notes" },
+            { "name": "English Language", "domain": "Languages", "marks": 74, "maxMarks": 100, "grade": "B", "remark": "Strong formal letter" },
+            { "name": "Commerce & Accounts", "domain": "Applied", "marks": 83, "maxMarks": 100, "grade": "A", "remark": "Distinction-level work" },
+            { "name": "Economics", "domain": "Humanities", "marks": 75, "maxMarks": 100, "grade": "A", "remark": "Clear policy evaluation" },
+            { "name": "Information Tech", "domain": "Applied", "marks": 79, "maxMarks": 100, "grade": "A", "remark": "Strong web project" },
+            { "name": "Citizenship Ed.", "domain": "Humanities", "marks": 72, "maxMarks": 100, "grade": "B", "remark": "Thoughtful essays" }
+          ]
+        }
+      }
+    },
+    {
+      "indexNumber": "BCC-2026-1105",
+      "name": "Kavindu Silva",
+      "class": "Grade 9-C",
+      "dob": "2012-03-08",
+      "pin": "7742",
+      "attendance": "82%",
+      "exams": {
+        "2026|term-1": {
+          "examLabel": "Term 1 Examination",
+          "year": "2026",
+          "publishedDate": "10 Apr 2026",
+          "classRank": "31 of 38",
+          "status": "Conditional Pass",
+          "statusTone": "warn",
+          "previousExamKey": null,
+          "teacherRemark": "Kavindu shows real enthusiasm in Physical Education and Art. Regular homework completion in Mathematics and Science will strengthen his foundation.",
+          "principalRemark": "We believe in your potential, Kavindu—let's build a steady attendance and study routine together.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 41, "maxMarks": 100, "grade": "S", "remark": "Practice fractions & ratios" },
+            { "name": "Science", "domain": "STEM", "marks": 43, "maxMarks": 100, "grade": "S", "remark": "Review key definitions" },
+            { "name": "English Language", "domain": "Languages", "marks": 54, "maxMarks": 100, "grade": "C", "remark": "Good oral storytelling" },
+            { "name": "Sinhala Language", "domain": "Languages", "marks": 58, "maxMarks": 100, "grade": "C", "remark": "Neat handwriting" },
+            { "name": "History", "domain": "Humanities", "marks": 48, "maxMarks": 100, "grade": "S", "remark": "Work on timeline recall" },
+            { "name": "Design & Tech", "domain": "Applied", "marks": 66, "maxMarks": 100, "grade": "B", "remark": "Creative workshop models" },
+            { "name": "Health & PE", "domain": "Applied", "marks": 76, "maxMarks": 100, "grade": "A", "remark": "Great team leadership" }
+          ]
+        },
+        "2026|mid-term": {
+          "examLabel": "Mid-Term Assessment",
+          "year": "2026",
+          "publishedDate": "18 Jul 2026",
+          "classRank": "33 of 38",
+          "status": "Needs Support",
+          "statusTone": "fail",
+          "previousExamKey": "2026|term-1",
+          "teacherRemark": "Absences in June affected Kavindu's Mathematics and Science units. Next step: join Tuesday afternoon Study Clinic and complete weekly practice sheets.",
+          "principalRemark": "One difficult exam does not define you. Our teachers and peer tutors are ready to help you bounce back.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 34, "maxMarks": 100, "grade": "W", "remark": "Support clinic recommended" },
+            { "name": "Science", "domain": "STEM", "marks": 38, "maxMarks": 100, "grade": "W", "remark": "Catch up on missed labs" },
+            { "name": "English Language", "domain": "Languages", "marks": 51, "maxMarks": 100, "grade": "C", "remark": "Steady reading progress" },
+            { "name": "Sinhala Language", "domain": "Languages", "marks": 55, "maxMarks": 100, "grade": "C", "remark": "Good comprehension" },
+            { "name": "History", "domain": "Humanities", "marks": 44, "maxMarks": 100, "grade": "S", "remark": "Focus on key dates" },
+            { "name": "Design & Tech", "domain": "Applied", "marks": 63, "maxMarks": 100, "grade": "C", "remark": "Solid practical effort" },
+            { "name": "Health & PE", "domain": "Applied", "marks": 78, "maxMarks": 100, "grade": "A", "remark": "Exemplary sportsmanship" }
+          ]
+        },
+        "2026|term-2": {
+          "examLabel": "Term 2 Examination",
+          "year": "2026",
+          "publishedDate": "24 Nov 2026",
+          "classRank": "32 of 38",
+          "status": "Needs Support",
+          "statusTone": "fail",
+          "previousExamKey": "2026|mid-term",
+          "teacherRemark": "Kavindu improved slightly in Science (+1) and Design (+5), though Mathematics and Science remain below the 40% pass mark. Next steps: attend the December Booster Clinic (Mon/Wed 2:30 PM) and book a Parent–Teacher Support Plan on 08 Dec.",
+          "principalRemark": "Your practical talents in Design and PE shine brightly. With guided support in Maths and Science over the break, you can turn these around in Term 3.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 35, "maxMarks": 100, "grade": "W", "remark": "Join Dec Booster Clinic" },
+            { "name": "Science", "domain": "STEM", "marks": 39, "maxMarks": 100, "grade": "W", "remark": "1 mark from pass — keep going!" },
+            { "name": "English Language", "domain": "Languages", "marks": 53, "maxMarks": 100, "grade": "C", "remark": "Consistent grammar" },
+            { "name": "Sinhala Language", "domain": "Languages", "marks": 57, "maxMarks": 100, "grade": "C", "remark": "Good essay structure" },
+            { "name": "History", "domain": "Humanities", "marks": 46, "maxMarks": 100, "grade": "S", "remark": "Clearer short answers" },
+            { "name": "Design & Tech", "domain": "Applied", "marks": 68, "maxMarks": 100, "grade": "B", "remark": "Strong woodwork project" },
+            { "name": "Health & PE", "domain": "Applied", "marks": 81, "maxMarks": 100, "grade": "A", "remark": "Distinction in athletics" }
+          ]
+        }
+      }
+    },
+    {
+      "indexNumber": "BCC-2026-1156",
+      "name": "Zainab Hassan",
+      "class": "Grade 12-Science",
+      "dob": "2009-11-03",
+      "pin": "5519",
+      "attendance": "95%",
+      "exams": {
+        "2026|term-1": {
+          "examLabel": "Term 1 Examination",
+          "year": "2026",
+          "publishedDate": "10 Apr 2026",
+          "classRank": "26 of 34",
+          "status": "Needs Support",
+          "statusTone": "fail",
+          "previousExamKey": null,
+          "teacherRemark": "Transitioning to A-Level Science is challenging, and Zainab struggled with Physics and Chemistry pace in Term 1. Recommended next step: weekly worked-example workshops.",
+          "principalRemark": "Take heart—early hurdles in Grade 12 are common. Use teacher office hours regularly.",
+          "subjects": [
+            { "name": "Combined Mathematics", "domain": "STEM", "marks": 44, "maxMarks": 100, "grade": "S", "remark": "Review calculus basics" },
+            { "name": "Physics", "domain": "STEM", "marks": 36, "maxMarks": 100, "grade": "W", "remark": "Needs support on vectors" },
+            { "name": "Chemistry", "domain": "STEM", "marks": 38, "maxMarks": 100, "grade": "W", "remark": "Practice mole calculations" },
+            { "name": "General English", "domain": "Languages", "marks": 74, "maxMarks": 100, "grade": "B", "remark": "Clear analytical prose" },
+            { "name": "General IT", "domain": "Applied", "marks": 69, "maxMarks": 100, "grade": "B", "remark": "Good algorithm trace" }
+          ]
+        },
+        "2026|mid-term": {
+          "examLabel": "Mid-Term Assessment",
+          "year": "2026",
+          "publishedDate": "18 Jul 2026",
+          "classRank": "17 of 34",
+          "status": "Pass — Merit",
+          "statusTone": "info",
+          "previousExamKey": "2026|term-1",
+          "teacherRemark": "Remarkable turnaround! Zainab attended every morning clinic and lifted both Physics and Chemistry comfortably above 55%.",
+          "principalRemark": "An inspiring mid-year leap—your resilience shows.",
+          "subjects": [
+            { "name": "Combined Mathematics", "domain": "STEM", "marks": 58, "maxMarks": 100, "grade": "C", "remark": "+14 mark improvement!" },
+            { "name": "Physics", "domain": "STEM", "marks": 56, "maxMarks": 100, "grade": "C", "remark": "Solid kinematics grasp" },
+            { "name": "Chemistry", "domain": "STEM", "marks": 61, "maxMarks": 100, "grade": "C", "remark": "Strong titration write-up" },
+            { "name": "General English", "domain": "Languages", "marks": 78, "maxMarks": 100, "grade": "A", "remark": "Refined argumentation" },
+            { "name": "General IT", "domain": "Applied", "marks": 74, "maxMarks": 100, "grade": "B", "remark": "Consistent coursework" }
+          ]
+        },
+        "2026|term-2": {
+          "examLabel": "Term 2 Examination",
+          "year": "2026",
+          "publishedDate": "24 Nov 2026",
+          "classRank": "8 of 34",
+          "status": "Pass — Credit",
+          "statusTone": "pass",
+          "previousExamKey": "2026|mid-term",
+          "teacherRemark": "Most Improved Scholar of the Term! Zainab jumped 18 rank spots since Term 1, achieving Credits and Distinctions across all Grade 12 Science subjects.",
+          "principalRemark": "Congratulations on your determination and remarkable academic turnaround at Badulla Central College!",
+          "subjects": [
+            { "name": "Combined Mathematics", "domain": "STEM", "marks": 72, "maxMarks": 100, "grade": "B", "remark": "Confident integration steps" },
+            { "name": "Physics", "domain": "STEM", "marks": 69, "maxMarks": 100, "grade": "B", "remark": "Clear wave optics work" },
+            { "name": "Chemistry", "domain": "STEM", "marks": 76, "maxMarks": 100, "grade": "A", "remark": "Excellent energetics section" },
+            { "name": "General English", "domain": "Languages", "marks": 84, "maxMarks": 100, "grade": "A", "remark": "Top tier comprehension" },
+            { "name": "General IT", "domain": "Applied", "marks": 81, "maxMarks": 100, "grade": "A", "remark": "Clean SQL & logic" }
+          ]
+        }
+      }
+    },
+    {
+      "indexNumber": "BCC-2026-1201",
+      "name": "Noah Jayawardena",
+      "class": "Grade 10-B",
+      "dob": "2011-08-19",
+      "pin": "6094",
+      "attendance": "91%",
+      "exams": {
+        "2026|term-1": {
+          "examLabel": "Term 1 Examination",
+          "year": "2026",
+          "publishedDate": "10 Apr 2026",
+          "classRank": "21 of 41",
+          "status": "Pass — Merit",
+          "statusTone": "info",
+          "previousExamKey": null,
+          "teacherRemark": "Noah shines in English Literature, History, and Art. Extra guided practice in Physics formulas will balance his overall profile.",
+          "principalRemark": "Creative thinker with strong verbal skills.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 52, "maxMarks": 100, "grade": "C", "remark": "Review quadratic equations" },
+            { "name": "Physics", "domain": "STEM", "marks": 45, "maxMarks": 100, "grade": "S", "remark": "Practice numerical problems" },
+            { "name": "Biology", "domain": "STEM", "marks": 61, "maxMarks": 100, "grade": "C", "remark": "Good cell drawings" },
+            { "name": "English Literature", "domain": "Languages", "marks": 84, "maxMarks": 100, "grade": "A", "remark": "Insightful poetry analysis" },
+            { "name": "History & Civics", "domain": "Humanities", "marks": 79, "maxMarks": 100, "grade": "A", "remark": "Strong essay voice" },
+            { "name": "Art & Visual Design", "domain": "Applied", "marks": 89, "maxMarks": 100, "grade": "A", "remark": "Expressive portfolio" }
+          ]
+        },
+        "2026|mid-term": {
+          "examLabel": "Mid-Term Assessment",
+          "year": "2026",
+          "publishedDate": "18 Jul 2026",
+          "classRank": "20 of 41",
+          "status": "Conditional Pass",
+          "statusTone": "warn",
+          "previousExamKey": "2026|term-1",
+          "teacherRemark": "Humanities and Arts remain Distinction level, while Physics dipped to 39%. Peer tutoring in Physics is underway.",
+          "principalRemark": "Keep leaning into your strengths while giving Physics 20 minutes of daily practice.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 54, "maxMarks": 100, "grade": "C", "remark": "Steadier geometry steps" },
+            { "name": "Physics", "domain": "STEM", "marks": 39, "maxMarks": 100, "grade": "W", "remark": "Attend Physics clinic" },
+            { "name": "Biology", "domain": "STEM", "marks": 63, "maxMarks": 100, "grade": "C", "remark": "Improved terminology" },
+            { "name": "English Literature", "domain": "Languages", "marks": 86, "maxMarks": 100, "grade": "A", "remark": "Highest essay mark" },
+            { "name": "History & Civics", "domain": "Humanities", "marks": 81, "maxMarks": 100, "grade": "A", "remark": "Nuanced source critique" },
+            { "name": "Art & Visual Design", "domain": "Applied", "marks": 91, "maxMarks": 100, "grade": "A", "remark": "Selected for exhibition" }
+          ]
+        },
+        "2026|term-2": {
+          "examLabel": "Term 2 Examination",
+          "year": "2026",
+          "publishedDate": "24 Nov 2026",
+          "classRank": "16 of 41",
+          "status": "Pass — Credit",
+          "statusTone": "pass",
+          "previousExamKey": "2026|mid-term",
+          "teacherRemark": "Great recovery in Physics (+12 marks) and steady gains in Maths! Noah's creative brilliance in Literature and Art continues to inspire the cohort.",
+          "principalRemark": "Well done lifting every subject into Pass/Distinction territory.",
+          "subjects": [
+            { "name": "Mathematics", "domain": "STEM", "marks": 60, "maxMarks": 100, "grade": "C", "remark": "Good progress in graphs" },
+            { "name": "Physics", "domain": "STEM", "marks": 51, "maxMarks": 100, "grade": "C", "remark": "Strong recovery (+12)!" },
+            { "name": "Biology", "domain": "STEM", "marks": 67, "maxMarks": 100, "grade": "B", "remark": "Clear ecology answers" },
+            { "name": "English Literature", "domain": "Languages", "marks": 88, "maxMarks": 100, "grade": "A", "remark": "Outstanding critical depth" },
+            { "name": "History & Civics", "domain": "Humanities", "marks": 83, "maxMarks": 100, "grade": "A", "remark": "Distinction-grade essays" },
+            { "name": "Art & Visual Design", "domain": "Applied", "marks": 93, "maxMarks": 100, "grade": "A", "remark": "Exceptional composition" }
+          ]
+        }
+      }
+    }
+  ]
+}
